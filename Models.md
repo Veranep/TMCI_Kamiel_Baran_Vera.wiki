@@ -6,6 +6,7 @@ Deep Neural Networks (DNNs) are extremely powerful, but need input and target ve
 
 _Kalchbrenner, N., Blunsom, P. (2013, October). Recurrent continuous translation models. Association for Computational Linguistics, Proceedings of the 2013 Conference on Empirical Methods in Natural Language Processing, 1700-1709. Retrieved November 20, 2019, from the ACL Anthology._
 This paper can be found [here](https://www.aclweb.org/anthology/D13-1176/).
+
 Nal Kalchbrenner is in Amsterdam, so even though the code is no longer on his website, we could email him/maybe even schedule a meeting.
 
 **Summary:**
